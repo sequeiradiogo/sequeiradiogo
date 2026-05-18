@@ -1,4 +1,4 @@
-# Hi, I'm Diogo 👋
+# Hi, I'm Diogo 
 Physics Engineer | Data & Experimental Systems | Python • SQL • ML
 
 I build data pipelines, simulation tools, and embedded prototypes.
