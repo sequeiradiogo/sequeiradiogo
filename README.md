@@ -1,12 +1,12 @@
-# Hi, I'm Diogo 
-Physics Engineer | Data & Experimental Systems | Python • SQL • ML
+# Diogo Sequeira
 
-I build data pipelines, simulation tools, and embedded prototypes.
+Physics Engineer working on data pipelines, simulation tools, and experimental systems.
 
-**Key areas:**
+**Focus areas**
 - ML models and signal classification
 - Experimental data acquisition (LabVIEW + Python)
-- Numerical simulation & modeling
+- Numerical simulation and modeling
 
-📫 Contact: diogosequeira3@gmail.com
+Stack: Python, SQL, ML
 
+Contact: diogosequeira3@gmail.com
